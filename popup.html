@@ -1,0 +1,45 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>HAUI Elearning Bypass</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="card">
+      <div class="header">
+        <img src="icons/icon.png" alt="" class="logo" />
+        <div class="title">
+          <h1>HAUI Elearning Bypass</h1>
+          <p class="sub">Copyright by ThanhDinhBao</p>
+        </div>
+      </div>
+
+      <div class="body">
+        <div class="row">
+          <button id="bypassBtn" class="btn-primary">Bypass</button>
+          <button id="countBtn" class="btn-ghost">Count</button>
+        </div>
+
+        <div class="info">
+          <div>Matched: <span id="matchedCount">0</span></div>
+          <div>Clicked: <span id="clickedCount">0</span></div>
+        </div>
+
+        <div class="notes">
+          <strong>Exclusion rule:</strong>
+          <div class="muted">If an element has these classes simultaneously: <code>w-100</code>, <code>overview-section-toggle</code>, <code>collapsed</code> — it will be skipped.</div>
+        </div>
+
+        <div id="log" class="log"></div>
+      </div>
+
+      <div class="footer">
+        <small>Use only on pages you are authorized to interact with.</small>
+      </div>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
